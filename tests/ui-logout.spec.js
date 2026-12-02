@@ -1,4 +1,3 @@
-
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 
